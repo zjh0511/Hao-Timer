@@ -1,0 +1,9 @@
+{
+  "appId": "com.focus.timer",
+  "appName": "FocusTimer",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "always"
+  }
+}
