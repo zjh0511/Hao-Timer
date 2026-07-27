@@ -6,7 +6,7 @@ import { TimerControls } from './components/TimerControls';
 import { MusicPlayer } from './components/MusicPlayer';
 import { MusicSelectorModal } from './components/MusicSelectorModal';
 import { SettingsModal } from './components/SettingsModal';
-import { iOSInstallGuide } from './components/iOSInstallGuide';
+import { IOSInstallGuide } from './components/iOSInstallGuide';
 import { MUSIC_TRACKS } from './audio/tracksData';
 import { audioEngine } from './audio/audioEngine';
 import { Timer as TimerIcon, Settings, Smartphone, Volume2, VolumeX } from 'lucide-react';
@@ -277,7 +277,7 @@ export function App() {
       />
 
       {/* iOS App Installation Guide Modal */}
-      <iOSInstallGuide
+      <IOSInstallGuide
         isOpen={isIOSGuideOpen}
         onClose={() => setIsIOSGuideOpen(false)}
       />

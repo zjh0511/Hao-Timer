@@ -1,7 +1,7 @@
 import React from 'react';
 import { X, Smartphone, Share, PlusSquare, Compass, Terminal, Cpu } from 'lucide-react';
 
-export const iOSInstallGuide = ({ isOpen, onClose }) => {
+export const IOSInstallGuide = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
   return (
